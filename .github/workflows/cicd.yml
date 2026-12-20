@@ -25,6 +25,7 @@ jobs:
 
       - name: run test
         run: |
+            app.py
             pytest test_app.py
             pytest > log.txt
         
