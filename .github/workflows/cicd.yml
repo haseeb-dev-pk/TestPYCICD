@@ -28,7 +28,7 @@ jobs:
             pytest > log.txt
         
       - name: Results
-        run: echo"Link Test Pass"
+        run: echo "Link Test Pass"
 
     
     
