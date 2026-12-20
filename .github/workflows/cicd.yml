@@ -25,12 +25,13 @@ jobs:
 
       - name: run test
         run: |
+            pytest test_app.py
             pytest > log.txt
         
       - name: Results
         run: |
             echo "Link Test Pass" > linklog.txt
-            
+
 
 
 
